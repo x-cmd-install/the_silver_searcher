@@ -18,8 +18,8 @@ Total: **5,709** lines of code across **33** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 3,932 | 211 | 491 | 12 |
-| CHeader | 1,153 | 149 | 162 | 11 |
+| C | 3,921 | 210 | 497 | 12 |
+| CHeader | 1,164 | 149 | 163 | 11 |
 | Sh | 356 | 40 | 51 | 8 |
 | M4 | 168 | 133 | 31 | 1 |
 | Autoconf | 58 | 0 | 17 | 1 |
@@ -42,39 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 27,126 · **Forks**: 1,432 · **Open issues**: 860 · **Contributors**: 215
+- **Stars**: 27,129 · **Forks**: 1,432 · **Open issues**: 860 · **Contributors**: 215
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 399 · **Open PRs**: 117 · **Closed issues**: 413 · **Open issues**: 447 · **Commits**: 2057
+- **Releases**: 0 · **Merged PRs**: 399 · **Open PRs**: 117 · **Closed issues**: 413 · **Open issues**: 447 · **Commits**: 2065
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-13 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 90d | 2026-09-13 | 0 | 0 | 1 | 0 | 2 | 0 |
-| last180d | 2026-06-15 | 0 | 0 | 2 | 0 | 3 | 0 |
-| 360d | 2025-12-17 | 0 | 0 | 4 | 0 | 5 | 0 |
-| last720d | 2024-12-22 | 0 | 0 | 5 | 0 | 14 | 0 |
-
-## Distribution status
-
-Reported by **146** distros on [repology.org](https://repology.org/project/the_silver_searcher). **92** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.2.0+git20200805` | ignored |
-| Debian 14 | `2.2.0+git20200805` | ignored |
-| Debian 13 | `2.2.0+git20200805` | ignored |
-| Ubuntu 26.04 LTS | `2.2.0+git20200805` | ignored |
-| Ubuntu 24.04 LTS | `2.2.0+git20200805` | ignored |
-| Arch | `2.2.0` | ✅ latest |
-| Homebrew | `2.2.0` | ✅ latest |
-| Fedora rawhide | `2.2.0^2020704.5a1c8d8` | ignored |
-| Void | `2.2.0` | ✅ latest |
-| Alpine edge | `2.2.0` | ✅ latest |
+| 30d | 2026-11-13 | 0 | 0 | 1 | 0 | 0 | 8 |
+| last60d | 2026-10-14 | 0 | 0 | 1 | 0 | 1 | 8 |
+| 90d | 2026-09-14 | 0 | 0 | 1 | 0 | 2 | 8 |
+| last180d | 2026-06-16 | 0 | 0 | 2 | 0 | 3 | 8 |
+| 360d | 2025-12-18 | 0 | 0 | 4 | 0 | 5 | 8 |
+| last720d | 2024-12-23 | 0 | 0 | 5 | 0 | 14 | 8 |
 
 ## Improve this data
 
@@ -85,4 +68,4 @@ Install metadata for the_silver_searcher lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:11:01Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T15:15:06Z._
