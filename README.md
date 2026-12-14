@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 27,129 · **Forks**: 1,432 · **Open issues**: 860 · **Contributors**: 215
+- **Stars**: 27,126 · **Forks**: 1,432 · **Open issues**: 860 · **Contributors**: 215
 
 ## Totals (cumulative)
 
@@ -52,12 +52,29 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 0 | 1 | 0 | 0 | 8 |
-| last60d | 2026-10-14 | 0 | 0 | 1 | 0 | 1 | 8 |
-| 90d | 2026-09-14 | 0 | 0 | 1 | 0 | 2 | 8 |
-| last180d | 2026-06-16 | 0 | 0 | 2 | 0 | 3 | 8 |
-| 360d | 2025-12-18 | 0 | 0 | 4 | 0 | 5 | 8 |
-| last720d | 2024-12-23 | 0 | 0 | 5 | 0 | 14 | 8 |
+| 30d | 2026-11-14 | 0 | 0 | 1 | 0 | 0 | 8 |
+| last60d | 2026-10-15 | 0 | 0 | 1 | 0 | 1 | 8 |
+| 90d | 2026-09-15 | 0 | 0 | 1 | 0 | 2 | 8 |
+| last180d | 2026-06-17 | 0 | 0 | 2 | 0 | 3 | 8 |
+| 360d | 2025-12-19 | 0 | 0 | 4 | 0 | 5 | 8 |
+| last720d | 2024-12-24 | 0 | 0 | 5 | 0 | 14 | 8 |
+
+## Distribution status
+
+Reported by **146** distros on [repology.org](https://repology.org/project/the_silver_searcher). **92** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.2.0+git20200805` | ignored |
+| Debian 14 | `2.2.0+git20200805` | ignored |
+| Debian 13 | `2.2.0+git20200805` | ignored |
+| Ubuntu 26.04 LTS | `2.2.0+git20200805` | ignored |
+| Ubuntu 24.04 LTS | `2.2.0+git20200805` | ignored |
+| Arch | `2.2.0` | ✅ latest |
+| Homebrew | `2.2.0` | ✅ latest |
+| Fedora rawhide | `2.2.0^2020704.5a1c8d8` | ignored |
+| Void | `2.2.0` | ✅ latest |
+| Alpine edge | `2.2.0` | ✅ latest |
 
 ## Improve this data
 
@@ -68,4 +85,4 @@ Install metadata for the_silver_searcher lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T15:15:06Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T16:22:41Z._
