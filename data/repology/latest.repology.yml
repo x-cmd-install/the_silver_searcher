@@ -9,17 +9,6 @@
   summary: Code searching tool similar to Ack, but faster
   licenses:
     - Apache-2.0
-- repo: npackd_stable64
-  srcname: ag64
-  binname: ag64
-  visiblename: Silver Searcher 64 bit
-  version: 2.2.0.22
-  origversion: null
-  status: untrusted
-  licenses:
-    - Apache License 2.0
-  categories:
-    - Development
 - repo: adelie_current
   subrepo: user
   srcname: the_silver_searcher
@@ -85,226 +74,20 @@
     - ncopa@alpinelinux.org
   licenses:
     - Apache-2.0
-- repo: alpine_3_18
-  subrepo: community
-  srcname: the_silver_searcher
-  binname: the_silver_searcher-doc
-  visiblename: the_silver_searcher-doc
-  version: 2.2.0
-  origversion: 2.2.0-r1
-  status: newest
-  summary: A code searching tool similar to ack, with a focus on speed. (documentation)
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: silversearcher-ag
+  binnames:
+    - silversearcher-ag
+  visiblename: silversearcher-ag
+  version: 2.2.0+git20200805
+  origversion: 2.2.0+git20200805-1.2
+  status: ignored
   maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_18
-  subrepo: community
-  srcname: the_silver_searcher
-  binname: the_silver_searcher-zsh-completion
-  visiblename: the_silver_searcher-zsh-completion
-  version: 2.2.0
-  origversion: 2.2.0-r1
-  status: newest
-  summary: Zsh completions for the_silver_searcher
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: the_silver_searcher
-  binname: the_silver_searcher
-  visiblename: the_silver_searcher
-  version: 2.2.0
-  origversion: 2.2.0-r1
-  status: newest
-  summary: A code searching tool similar to ack, with a focus on speed.
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: the_silver_searcher
-  binname: the_silver_searcher-bash-completion
-  visiblename: the_silver_searcher-bash-completion
-  version: 2.2.0
-  origversion: 2.2.0-r1
-  status: newest
-  summary: Bash completions for the_silver_searcher
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: the_silver_searcher
-  binname: the_silver_searcher-doc
-  visiblename: the_silver_searcher-doc
-  version: 2.2.0
-  origversion: 2.2.0-r1
-  status: newest
-  summary: A code searching tool similar to ack, with a focus on speed. (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_19
-  subrepo: community
-  srcname: the_silver_searcher
-  binname: the_silver_searcher-zsh-completion
-  visiblename: the_silver_searcher-zsh-completion
-  version: 2.2.0
-  origversion: 2.2.0-r1
-  status: newest
-  summary: Zsh completions for the_silver_searcher
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: the_silver_searcher
-  binname: the_silver_searcher
-  visiblename: the_silver_searcher
-  version: 2.2.0
-  origversion: 2.2.0-r1
-  status: newest
-  summary: A code searching tool similar to ack, with a focus on speed.
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: the_silver_searcher
-  binname: the_silver_searcher-bash-completion
-  visiblename: the_silver_searcher-bash-completion
-  version: 2.2.0
-  origversion: 2.2.0-r1
-  status: newest
-  summary: Bash completions for the_silver_searcher
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: the_silver_searcher
-  binname: the_silver_searcher-doc
-  visiblename: the_silver_searcher-doc
-  version: 2.2.0
-  origversion: 2.2.0-r1
-  status: newest
-  summary: A code searching tool similar to ack, with a focus on speed. (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_20
-  subrepo: community
-  srcname: the_silver_searcher
-  binname: the_silver_searcher-zsh-completion
-  visiblename: the_silver_searcher-zsh-completion
-  version: 2.2.0
-  origversion: 2.2.0-r1
-  status: newest
-  summary: Zsh completions for the_silver_searcher
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: the_silver_searcher
-  binname: the_silver_searcher
-  visiblename: the_silver_searcher
-  version: 2.2.0
-  origversion: 2.2.0-r1
-  status: newest
-  summary: A code searching tool similar to ack, with a focus on speed.
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: the_silver_searcher
-  binname: the_silver_searcher-bash-completion
-  visiblename: the_silver_searcher-bash-completion
-  version: 2.2.0
-  origversion: 2.2.0-r1
-  status: newest
-  summary: Bash completions for the_silver_searcher
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: the_silver_searcher
-  binname: the_silver_searcher-doc
-  visiblename: the_silver_searcher-doc
-  version: 2.2.0
-  origversion: 2.2.0-r1
-  status: newest
-  summary: A code searching tool similar to ack, with a focus on speed. (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_21
-  subrepo: community
-  srcname: the_silver_searcher
-  binname: the_silver_searcher-zsh-completion
-  visiblename: the_silver_searcher-zsh-completion
-  version: 2.2.0
-  origversion: 2.2.0-r1
-  status: newest
-  summary: Zsh completions for the_silver_searcher
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: the_silver_searcher
-  binname: the_silver_searcher
-  visiblename: the_silver_searcher
-  version: 2.2.0
-  origversion: 2.2.0-r1
-  status: newest
-  summary: A code searching tool similar to ack, with a focus on speed.
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: alpine_3_22
-  subrepo: community
-  srcname: the_silver_searcher
-  binname: the_silver_searcher-bash-completion
-  visiblename: the_silver_searcher-bash-completion
-  version: 2.2.0
-  origversion: 2.2.0-r1
-  status: newest
-  summary: Bash completions for the_silver_searcher
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Apache-2.0
-- repo: npackd_stable64
-  srcname: ag64
-  binname: ag64
-  visiblename: Silver Searcher 64 bit
-  version: 2.2.0.58
-  origversion: null
-  status: untrusted
-  licenses:
-    - Apache License 2.0
+    - mizuno-as@ubuntu.com
   categories:
-    - Development
-- repo: alpine_3_22
+    - misc
+- repo: alpine_3_18
   subrepo: community
   srcname: the_silver_searcher
   binname: the_silver_searcher-doc
@@ -317,7 +100,7 @@
     - ncopa@alpinelinux.org
   licenses:
     - Apache-2.0
-- repo: alpine_3_22
+- repo: alpine_3_18
   subrepo: community
   srcname: the_silver_searcher
   binname: the_silver_searcher-zsh-completion
@@ -330,7 +113,7 @@
     - ncopa@alpinelinux.org
   licenses:
     - Apache-2.0
-- repo: alpine_3_23
+- repo: alpine_3_19
   subrepo: community
   srcname: the_silver_searcher
   binname: the_silver_searcher
@@ -343,7 +126,7 @@
     - ncopa@alpinelinux.org
   licenses:
     - Apache-2.0
-- repo: alpine_3_23
+- repo: alpine_3_19
   subrepo: community
   srcname: the_silver_searcher
   binname: the_silver_searcher-bash-completion
@@ -356,7 +139,7 @@
     - ncopa@alpinelinux.org
   licenses:
     - Apache-2.0
-- repo: alpine_3_23
+- repo: alpine_3_19
   subrepo: community
   srcname: the_silver_searcher
   binname: the_silver_searcher-doc
@@ -369,7 +152,7 @@
     - ncopa@alpinelinux.org
   licenses:
     - Apache-2.0
-- repo: alpine_3_23
+- repo: alpine_3_19
   subrepo: community
   srcname: the_silver_searcher
   binname: the_silver_searcher-zsh-completion
@@ -382,7 +165,7 @@
     - ncopa@alpinelinux.org
   licenses:
     - Apache-2.0
-- repo: alpine_3_24
+- repo: alpine_3_20
   subrepo: community
   srcname: the_silver_searcher
   binname: the_silver_searcher
@@ -395,7 +178,7 @@
     - ncopa@alpinelinux.org
   licenses:
     - Apache-2.0
-- repo: alpine_3_24
+- repo: alpine_3_20
   subrepo: community
   srcname: the_silver_searcher
   binname: the_silver_searcher-bash-completion
@@ -404,6 +187,19 @@
   origversion: 2.2.0-r1
   status: newest
   summary: Bash completions for the_silver_searcher
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_20
+  subrepo: community
+  srcname: the_silver_searcher
+  binname: the_silver_searcher-doc
+  visiblename: the_silver_searcher-doc
+  version: 2.2.0
+  origversion: 2.2.0-r1
+  status: newest
+  summary: A code searching tool similar to ack, with a focus on speed. (documentation)
   maintainers:
     - ncopa@alpinelinux.org
   licenses:
@@ -420,6 +216,208 @@
     - jca@wxcvbn.org
   categories:
     - textproc
+- repo: alpine_3_20
+  subrepo: community
+  srcname: the_silver_searcher
+  binname: the_silver_searcher-zsh-completion
+  visiblename: the_silver_searcher-zsh-completion
+  version: 2.2.0
+  origversion: 2.2.0-r1
+  status: newest
+  summary: Zsh completions for the_silver_searcher
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: the_silver_searcher
+  binname: the_silver_searcher
+  visiblename: the_silver_searcher
+  version: 2.2.0
+  origversion: 2.2.0-r1
+  status: newest
+  summary: A code searching tool similar to ack, with a focus on speed.
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: the_silver_searcher
+  binname: the_silver_searcher-bash-completion
+  visiblename: the_silver_searcher-bash-completion
+  version: 2.2.0
+  origversion: 2.2.0-r1
+  status: newest
+  summary: Bash completions for the_silver_searcher
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: the_silver_searcher
+  binname: the_silver_searcher-doc
+  visiblename: the_silver_searcher-doc
+  version: 2.2.0
+  origversion: 2.2.0-r1
+  status: newest
+  summary: A code searching tool similar to ack, with a focus on speed. (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_21
+  subrepo: community
+  srcname: the_silver_searcher
+  binname: the_silver_searcher-zsh-completion
+  visiblename: the_silver_searcher-zsh-completion
+  version: 2.2.0
+  origversion: 2.2.0-r1
+  status: newest
+  summary: Zsh completions for the_silver_searcher
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: the_silver_searcher
+  binname: the_silver_searcher
+  visiblename: the_silver_searcher
+  version: 2.2.0
+  origversion: 2.2.0-r1
+  status: newest
+  summary: A code searching tool similar to ack, with a focus on speed.
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: the_silver_searcher
+  binname: the_silver_searcher-bash-completion
+  visiblename: the_silver_searcher-bash-completion
+  version: 2.2.0
+  origversion: 2.2.0-r1
+  status: newest
+  summary: Bash completions for the_silver_searcher
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: distri
+  srcname: silversearcher
+  binname: silversearcher
+  visiblename: silversearcher
+  version: 2.2.0
+  origversion: 2.2.0-7
+  status: newest
+- repo: alpine_3_22
+  subrepo: community
+  srcname: the_silver_searcher
+  binname: the_silver_searcher-doc
+  visiblename: the_silver_searcher-doc
+  version: 2.2.0
+  origversion: 2.2.0-r1
+  status: newest
+  summary: A code searching tool similar to ack, with a focus on speed. (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_22
+  subrepo: community
+  srcname: the_silver_searcher
+  binname: the_silver_searcher-zsh-completion
+  visiblename: the_silver_searcher-zsh-completion
+  version: 2.2.0
+  origversion: 2.2.0-r1
+  status: newest
+  summary: Zsh completions for the_silver_searcher
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: the_silver_searcher
+  binname: the_silver_searcher
+  visiblename: the_silver_searcher
+  version: 2.2.0
+  origversion: 2.2.0-r1
+  status: newest
+  summary: A code searching tool similar to ack, with a focus on speed.
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: the_silver_searcher
+  binname: the_silver_searcher-bash-completion
+  visiblename: the_silver_searcher-bash-completion
+  version: 2.2.0
+  origversion: 2.2.0-r1
+  status: newest
+  summary: Bash completions for the_silver_searcher
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: the_silver_searcher
+  binname: the_silver_searcher-doc
+  visiblename: the_silver_searcher-doc
+  version: 2.2.0
+  origversion: 2.2.0-r1
+  status: newest
+  summary: A code searching tool similar to ack, with a focus on speed. (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_23
+  subrepo: community
+  srcname: the_silver_searcher
+  binname: the_silver_searcher-zsh-completion
+  visiblename: the_silver_searcher-zsh-completion
+  version: 2.2.0
+  origversion: 2.2.0-r1
+  status: newest
+  summary: Zsh completions for the_silver_searcher
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: the_silver_searcher
+  binname: the_silver_searcher
+  visiblename: the_silver_searcher
+  version: 2.2.0
+  origversion: 2.2.0-r1
+  status: newest
+  summary: A code searching tool similar to ack, with a focus on speed.
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
+- repo: alpine_3_24
+  subrepo: community
+  srcname: the_silver_searcher
+  binname: the_silver_searcher-bash-completion
+  visiblename: the_silver_searcher-bash-completion
+  version: 2.2.0
+  origversion: 2.2.0-r1
+  status: newest
+  summary: Bash completions for the_silver_searcher
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Apache-2.0
 - repo: alpine_3_24
   subrepo: community
   srcname: the_silver_searcher
@@ -433,19 +431,6 @@
     - ncopa@alpinelinux.org
   licenses:
     - Apache-2.0
-- repo: debian_11
-  subrepo: bullseye/main
-  srcname: silversearcher-ag
-  binnames:
-    - silversearcher-ag
-  visiblename: silversearcher-ag
-  version: 2.2.0+git20200805
-  origversion: 2.2.0+git20200805-1
-  status: ignored
-  maintainers:
-    - mizuno-as@ubuntu.com
-  categories:
-    - misc
 - repo: alpine_3_24
   subrepo: community
   srcname: the_silver_searcher
@@ -524,6 +509,17 @@
     - ncopa@alpinelinux.org
   licenses:
     - Apache-2.0
+- repo: epel_7
+  srcname: the_silver_searcher
+  visiblename: the_silver_searcher
+  version: 2.1.0
+  origversion: 2.1.0-1.el7
+  status: outdated
+  summary: Super-fast text searching tool (ag)
+  licenses:
+    - ASL 2.0 and BSD
+  categories:
+    - Applications/Text
 - repo: alpine_edge
   subrepo: community
   srcname: the_silver_searcher
@@ -537,18 +533,6 @@
     - ncopa@alpinelinux.org
   licenses:
     - Apache-2.0
-- repo: exherbo
-  subrepo: mawww
-  srcname: dev-util/the_silver_searcher
-  visiblename: dev-util/the_silver_searcher
-  version: scm
-  origversion: null
-  status: rolling
-  summary: A code-searching tool similar to ack, but faster
-  maintainers:
-    - fallback-mnt-exherbo@repology
-  categories:
-    - dev-util
 - repo: alpine_edge
   subrepo: community
   srcname: the_silver_searcher
@@ -562,6 +546,16 @@
     - ncopa@alpinelinux.org
   licenses:
     - Apache-2.0
+- repo: msys2_clang64
+  srcname: mingw-w64-ag
+  binname: mingw-w64-clang-x86_64-ag
+  visiblename: mingw-w64-clang-x86_64-ag
+  version: 2.2.0+r68
+  origversion: 2.2.0+r68-1
+  status: outdated
+  summary: 'The Silver Searcher: An attempt to make something better than ack, which itself is better than grep (mingw-w64)'
+  licenses:
+    - spdx:Apache-2.0
 - repo: alpine_edge
   subrepo: community
   srcname: the_silver_searcher
@@ -675,6 +669,19 @@
     - marco.atzeri@cygwin
   categories:
     - Debug
+- repo: debian_11
+  subrepo: bullseye/main
+  srcname: silversearcher-ag
+  binnames:
+    - silversearcher-ag
+  visiblename: silversearcher-ag
+  version: 2.2.0+git20200805
+  origversion: 2.2.0+git20200805-1
+  status: ignored
+  maintainers:
+    - mizuno-as@ubuntu.com
+  categories:
+    - misc
 - repo: debian_12
   subrepo: bookworm/main
   srcname: silversearcher-ag
@@ -753,37 +760,6 @@
     - mizuno-as@ubuntu.com
   categories:
     - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: silversearcher-ag
-  binnames:
-    - silversearcher-ag
-  visiblename: silversearcher-ag
-  version: 2.2.0+git20200805
-  origversion: 2.2.0+git20200805-1.2
-  status: ignored
-  maintainers:
-    - mizuno-as@ubuntu.com
-  categories:
-    - misc
-- repo: distri
-  srcname: silversearcher
-  binname: silversearcher
-  visiblename: silversearcher
-  version: 2.2.0
-  origversion: 2.2.0-7
-  status: newest
-- repo: epel_7
-  srcname: the_silver_searcher
-  visiblename: the_silver_searcher
-  version: 2.1.0
-  origversion: 2.1.0-1.el7
-  status: outdated
-  summary: Super-fast text searching tool (ag)
-  licenses:
-    - ASL 2.0 and BSD
-  categories:
-    - Applications/Text
 - repo: epel_8
   srcname: the_silver_searcher
   visiblename: the_silver_searcher
@@ -817,6 +793,18 @@
   version: 2.2.0
   origversion: null
   status: newest
+  summary: A code-searching tool similar to ack, but faster
+  maintainers:
+    - fallback-mnt-exherbo@repology
+  categories:
+    - dev-util
+- repo: exherbo
+  subrepo: mawww
+  srcname: dev-util/the_silver_searcher
+  visiblename: dev-util/the_silver_searcher
+  version: scm
+  origversion: null
+  status: rolling
   summary: A code-searching tool similar to ack, but faster
   maintainers:
     - fallback-mnt-exherbo@repology
@@ -1075,23 +1063,13 @@
   summary: Code searching tool similar to Ack, but faster
   licenses:
     - Apache-2.0
-- repo: msys2_clang64
-  srcname: mingw-w64-ag
-  binname: mingw-w64-clang-x86_64-ag
-  visiblename: mingw-w64-clang-x86_64-ag
-  version: 2.2.0
-  origversion: 2.2.0-5
-  status: newest
-  summary: 'The Silver Searcher: An attempt to make something better than ack, which itself is better than grep (mingw-w64)'
-  licenses:
-    - spdx:Apache-2.0
 - repo: msys2_clangarm64
   srcname: mingw-w64-ag
   binname: mingw-w64-clang-aarch64-ag
   visiblename: mingw-w64-clang-aarch64-ag
-  version: 2.2.0
-  origversion: 2.2.0-5
-  status: newest
+  version: 2.2.0+r68
+  origversion: 2.2.0+r68-1
+  status: outdated
   summary: 'The Silver Searcher: An attempt to make something better than ack, which itself is better than grep (mingw-w64)'
   licenses:
     - spdx:Apache-2.0
@@ -1099,9 +1077,9 @@
   srcname: mingw-w64-ag
   binname: mingw-w64-ucrt-x86_64-ag
   visiblename: mingw-w64-ucrt-x86_64-ag
-  version: 2.2.0
-  origversion: 2.2.0-5
-  status: newest
+  version: 2.2.0+r68
+  origversion: 2.2.0+r68-1
+  status: outdated
   summary: 'The Silver Searcher: An attempt to make something better than ack, which itself is better than grep (mingw-w64)'
   licenses:
     - spdx:Apache-2.0
@@ -1233,6 +1211,28 @@
   version: "2.2"
   origversion: null
   status: newest
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
+- repo: npackd_stable64
+  srcname: ag64
+  binname: ag64
+  visiblename: Silver Searcher 64 bit
+  version: 2.2.0.22
+  origversion: null
+  status: untrusted
+  licenses:
+    - Apache License 2.0
+  categories:
+    - Development
+- repo: npackd_stable64
+  srcname: ag64
+  binname: ag64
+  visiblename: Silver Searcher 64 bit
+  version: 2.2.0.58
+  origversion: null
+  status: untrusted
   licenses:
     - Apache License 2.0
   categories:
