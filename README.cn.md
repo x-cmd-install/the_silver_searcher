@@ -42,7 +42,7 @@ x install the_silver_searcher
 
 ## 流行度
 
-- **Star**: 27,130 · **Fork**: 1,431 · **开放 issue**: 860 · **贡献者**: 215
+- **Star**: 27,129 · **Fork**: 1,431 · **开放 issue**: 860 · **贡献者**: 215
 
 ## 累计统计
 
@@ -52,29 +52,12 @@ x install the_silver_searcher
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 1 | 0 | 0 | 10 |
-| last60d | 2026-10-19 | 0 | 0 | 1 | 0 | 0 | 10 |
-| 90d | 2026-09-19 | 0 | 0 | 1 | 0 | 2 | 10 |
-| last180d | 2026-06-21 | 0 | 0 | 2 | 0 | 3 | 10 |
-| 360d | 2025-12-23 | 0 | 0 | 4 | 0 | 5 | 10 |
-| last720d | 2024-12-28 | 0 | 0 | 5 | 0 | 13 | 10 |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/the_silver_searcher) 上共有 **146** 个发行版报告此项目。**89** 个 ✅ 已是最新上游版本，**10** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `2.2.0+git20200805` | ignored |
-| Debian 14 | `2.2.0+git20200805` | ignored |
-| Debian 13 | `2.2.0+git20200805` | ignored |
-| Ubuntu 26.04 LTS | `2.2.0+git20200805` | ignored |
-| Ubuntu 24.04 LTS | `2.2.0+git20200805` | ignored |
-| Arch | `2.2.0` | ✅ latest |
-| Homebrew | `2.2.0` | ✅ latest |
-| Fedora rawhide | `2.2.0^2020704.5a1c8d8` | ignored |
-| Void | `2.2.0` | ✅ latest |
-| Alpine edge | `2.2.0` | ✅ latest |
+| 30d | 2026-11-19 | 0 | 0 | 1 | 0 | 0 | 10 |
+| last60d | 2026-10-20 | 0 | 0 | 1 | 0 | 0 | 10 |
+| 90d | 2026-09-20 | 0 | 0 | 1 | 0 | 2 | 10 |
+| last180d | 2026-06-22 | 0 | 0 | 2 | 0 | 3 | 10 |
+| 360d | 2025-12-24 | 0 | 0 | 4 | 0 | 5 | 10 |
+| last720d | 2024-12-29 | 0 | 0 | 5 | 0 | 13 | 10 |
 
 ## 改进这些数据
 
@@ -85,4 +68,4 @@ the_silver_searcher 的安装元数据由 [x-cmd/install](https://github.com/x-c
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261218.yml` · 2026-12-18T06:11:30Z._
+_数据快照: `data/card/261219.yml` · 2026-12-19T06:24:25Z._
