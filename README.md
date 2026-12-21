@@ -14,13 +14,13 @@ x install the_silver_searcher
 
 ## Code insight
 
-Total: **5,825** lines of code across **33** files in the top 5 languages.
+Total: **5,795** lines of code across **33** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 4,032 | 209 | 503 | 12 |
-| CHeader | 1,167 | 149 | 164 | 11 |
-| Sh | 359 | 40 | 51 | 8 |
+| C | 4,005 | 214 | 497 | 12 |
+| CHeader | 1,163 | 149 | 164 | 11 |
+| Sh | 360 | 41 | 52 | 8 |
 | M4 | 168 | 133 | 31 | 1 |
 | Autoconf | 57 | 0 | 17 | 1 |
 
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 27,132 · **Forks**: 1,433 · **Open issues**: 860 · **Contributors**: 215
+- **Stars**: 27,133 · **Forks**: 1,433 · **Open issues**: 860 · **Contributors**: 215
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 399 · **Open PRs**: 118 · **Closed issues**: 413 · **Open issues**: 447 · **Commits**: 2068
+- **Releases**: 0 · **Merged PRs**: 399 · **Open PRs**: 118 · **Closed issues**: 413 · **Open issues**: 447 · **Commits**: 2071
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 0 | 0 | 2 | 0 | 0 | 11 |
-| last60d | 2026-10-21 | 0 | 0 | 2 | 0 | 0 | 11 |
-| 90d | 2026-09-21 | 0 | 0 | 2 | 0 | 2 | 11 |
-| last180d | 2026-06-23 | 0 | 0 | 3 | 0 | 3 | 11 |
-| 360d | 2025-12-25 | 0 | 0 | 5 | 0 | 5 | 11 |
-| last720d | 2024-12-30 | 0 | 0 | 6 | 0 | 13 | 11 |
+| 30d | 2026-11-21 | 0 | 0 | 2 | 0 | 0 | 14 |
+| last60d | 2026-10-22 | 0 | 0 | 2 | 0 | 0 | 14 |
+| 90d | 2026-09-22 | 0 | 0 | 2 | 0 | 2 | 14 |
+| last180d | 2026-06-24 | 0 | 0 | 3 | 0 | 3 | 14 |
+| 360d | 2025-12-26 | 0 | 0 | 5 | 0 | 5 | 14 |
+| last720d | 2024-12-31 | 0 | 0 | 6 | 0 | 13 | 14 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for the_silver_searcher lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:46:21Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T06:38:39Z._
