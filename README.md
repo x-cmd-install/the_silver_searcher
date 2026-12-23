@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 27,134 · **Forks**: 1,433 · **Open issues**: 860 · **Contributors**: 215
+- **Stars**: 27,134 · **Forks**: 1,432 · **Open issues**: 860 · **Contributors**: 215
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 399 · **Open PRs**: 118 · **Closed issues**: 413 · **Open issues**: 447 · **Commits**: 2071
+- **Releases**: 0 · **Merged PRs**: 399 · **Open PRs**: 117 · **Closed issues**: 413 · **Open issues**: 447 · **Commits**: 2071
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 2 | 0 | 0 | 14 |
-| last60d | 2026-10-23 | 0 | 0 | 2 | 0 | 0 | 14 |
-| 90d | 2026-09-23 | 0 | 0 | 2 | 0 | 2 | 14 |
-| last180d | 2026-06-25 | 0 | 0 | 3 | 0 | 3 | 14 |
-| 360d | 2025-12-27 | 0 | 0 | 5 | 0 | 5 | 14 |
-| last720d | 2025-01-01 | 0 | 0 | 6 | 0 | 13 | 14 |
+| 30d | 2026-11-23 | 0 | 0 | 1 | 0 | 0 | 14 |
+| last60d | 2026-10-24 | 0 | 0 | 1 | 0 | 0 | 14 |
+| 90d | 2026-09-24 | 0 | 0 | 1 | 0 | 2 | 14 |
+| last180d | 2026-06-26 | 0 | 0 | 2 | 0 | 3 | 14 |
+| 360d | 2025-12-28 | 0 | 0 | 4 | 0 | 5 | 14 |
+| last720d | 2025-01-02 | 0 | 0 | 5 | 0 | 13 | 14 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for the_silver_searcher lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:23:05Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:39:53Z._
