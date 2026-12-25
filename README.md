@@ -14,11 +14,11 @@ x install the_silver_searcher
 
 ## Code insight
 
-Total: **5,910** lines of code across **34** files in the top 5 languages.
+Total: **5,935** lines of code across **34** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 4,048 | 220 | 500 | 12 |
+| C | 4,067 | 220 | 501 | 12 |
 | CHeader | 1,161 | 149 | 164 | 11 |
 | Sh | 434 | 46 | 71 | 9 |
 | M4 | 168 | 133 | 31 | 1 |
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 27,136 · **Forks**: 1,433 · **Open issues**: 860 · **Contributors**: 215
+- **Stars**: 27,137 · **Forks**: 1,433 · **Open issues**: 860 · **Contributors**: 215
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 399 · **Open PRs**: 117 · **Closed issues**: 413 · **Open issues**: 447 · **Commits**: 2075
+- **Releases**: 0 · **Merged PRs**: 399 · **Open PRs**: 117 · **Closed issues**: 413 · **Open issues**: 447 · **Commits**: 2079
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 1 | 0 | 0 | 18 |
-| last60d | 2026-10-25 | 0 | 0 | 1 | 0 | 0 | 18 |
-| 90d | 2026-09-25 | 0 | 0 | 1 | 0 | 2 | 18 |
-| last180d | 2026-06-27 | 0 | 0 | 2 | 0 | 3 | 18 |
-| 360d | 2025-12-29 | 0 | 0 | 4 | 0 | 5 | 18 |
-| last720d | 2025-01-03 | 0 | 0 | 5 | 0 | 13 | 18 |
+| 30d | 2026-11-25 | 0 | 0 | 1 | 0 | 0 | 22 |
+| last60d | 2026-10-26 | 0 | 0 | 1 | 0 | 0 | 22 |
+| 90d | 2026-09-26 | 0 | 0 | 1 | 0 | 2 | 22 |
+| last180d | 2026-06-28 | 0 | 0 | 2 | 0 | 3 | 22 |
+| 360d | 2025-12-30 | 0 | 0 | 4 | 0 | 5 | 22 |
+| last720d | 2025-01-04 | 0 | 0 | 5 | 0 | 13 | 22 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for the_silver_searcher lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:57:23Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:29:36Z._
