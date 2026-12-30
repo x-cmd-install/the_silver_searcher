@@ -26,12 +26,12 @@ Total: **6,030** lines of code across **34** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **3.4 / 10**
+Overall score: **3.5 / 10**
 
 Lowest-scoring checks:
 
+- **Code-Review** (0/10) — Found 1/30 approved changesets -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 - **Dangerous-Workflow** (-1/10) — no workflows found
 
 ## Source
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 27,140 · **Forks**: 1,433 · **Open issues**: 861 · **Contributors**: 215
+- **Stars**: 27,141 · **Forks**: 1,434 · **Open issues**: 861 · **Contributors**: 215
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 399 · **Open PRs**: 117 · **Closed issues**: 413 · **Open issues**: 448 · **Commits**: 2086
+- **Releases**: 0 · **Merged PRs**: 399 · **Open PRs**: 118 · **Closed issues**: 413 · **Open issues**: 448 · **Commits**: 2086
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-30 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 90d | 2026-09-30 | 0 | 0 | 1 | 0 | 2 | 0 |
-| last180d | 2026-07-02 | 0 | 0 | 2 | 0 | 4 | 0 |
-| 360d | 2026-01-03 | 0 | 0 | 3 | 0 | 6 | 0 |
-| last720d | 2025-01-08 | 0 | 0 | 5 | 0 | 14 | 29 |
+| 30d | 2026-11-30 | 0 | 0 | 2 | 0 | 1 | 29 |
+| last60d | 2026-10-31 | 0 | 0 | 2 | 0 | 1 | 29 |
+| 90d | 2026-10-01 | 0 | 0 | 2 | 0 | 2 | 29 |
+| last180d | 2026-07-03 | 0 | 0 | 3 | 0 | 4 | 29 |
+| 360d | 2026-01-04 | 0 | 0 | 4 | 0 | 6 | 29 |
+| last720d | 2025-01-09 | 0 | 0 | 6 | 0 | 14 | 29 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for the_silver_searcher lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:18:09Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:29:08Z._

@@ -26,12 +26,12 @@ x install the_silver_searcher
 
 ## OpenSSF Scorecard 评分
 
-总评分: **3.4 / 10**
+总评分: **3.5 / 10**
 
 评分最低的几项:
 
+- **Code-Review** (0/10) — Found 1/30 approved changesets -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
 - **Dangerous-Workflow** (-1/10) — no workflows found
 
 ## 源代码
@@ -42,22 +42,22 @@ x install the_silver_searcher
 
 ## 流行度
 
-- **Star**: 27,140 · **Fork**: 1,433 · **开放 issue**: 861 · **贡献者**: 215
+- **Star**: 27,141 · **Fork**: 1,434 · **开放 issue**: 861 · **贡献者**: 215
 
 ## 累计统计
 
-- **发布数**: 0 · **已合并 PR**: 399 · **开放 PR**: 117 · **已关闭 issue**: 413 · **开放 issue**: 448 · **提交数**: 2086
+- **发布数**: 0 · **已合并 PR**: 399 · **开放 PR**: 118 · **已关闭 issue**: 413 · **开放 issue**: 448 · **提交数**: 2086
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-30 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 90d | 2026-09-30 | 0 | 0 | 1 | 0 | 2 | 0 |
-| last180d | 2026-07-02 | 0 | 0 | 2 | 0 | 4 | 0 |
-| 360d | 2026-01-03 | 0 | 0 | 3 | 0 | 6 | 0 |
-| last720d | 2025-01-08 | 0 | 0 | 5 | 0 | 14 | 29 |
+| 30d | 2026-11-30 | 0 | 0 | 2 | 0 | 1 | 29 |
+| last60d | 2026-10-31 | 0 | 0 | 2 | 0 | 1 | 29 |
+| 90d | 2026-10-01 | 0 | 0 | 2 | 0 | 2 | 29 |
+| last180d | 2026-07-03 | 0 | 0 | 3 | 0 | 4 | 29 |
+| 360d | 2026-01-04 | 0 | 0 | 4 | 0 | 6 | 29 |
+| last720d | 2025-01-09 | 0 | 0 | 6 | 0 | 14 | 29 |
 
 ## 改进这些数据
 
@@ -68,4 +68,4 @@ the_silver_searcher 的安装元数据由 [x-cmd/install](https://github.com/x-c
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T08:18:09Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T07:29:09Z._
