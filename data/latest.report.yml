@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:49:53Z
+  collectedAt: 2027-01-02T07:26:20Z
 timeline:
   created: 2011-11-19
   lastCommit: 2026-12-31
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 27138
+  star: 27142
   watcher: 409
   fork: 1434
   release: 0
@@ -34,7 +34,7 @@ language:
 totalBytes: 328015
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
     openPR: 2
@@ -42,7 +42,7 @@ recent:
     openIssue: 1
     commit: 31
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
     mergedPR: 0
     openPR: 2
@@ -50,7 +50,7 @@ recent:
     openIssue: 1
     commit: 31
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 0
     openPR: 2
@@ -58,7 +58,7 @@ recent:
     openIssue: 2
     commit: 31
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
     mergedPR: 0
     openPR: 3
@@ -66,7 +66,7 @@ recent:
     openIssue: 4
     commit: 31
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
     mergedPR: 0
     openPR: 4
@@ -74,7 +74,7 @@ recent:
     openIssue: 6
     commit: 31
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
     mergedPR: 0
     openPR: 6
@@ -90,7 +90,7 @@ total:
   commit: 2088
 ---
 path: /home/runner/.x-repo/github.com/ggreer/the_silver_searcher
-collectedAt: 2027-01-01T07:49:54Z
+collectedAt: 2027-01-02T07:26:21Z
 loc:
   C:
     code: 4186
